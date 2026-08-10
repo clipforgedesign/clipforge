@@ -14,7 +14,7 @@ ClipForge
   ·
   <a href="https://clipforge.design/features">Features</a>
   ·
-  <a href="https://clipforge.design/pricing">Pricing</a>
+  <a href="https://clipforge.design/#pricing">Pricing</a>
 </p>
 
 ⸻
